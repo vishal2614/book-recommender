@@ -1,0 +1,8 @@
+# raw and processed data (download Book-Crossing yourself; see README)
+*.pkl
+# python / notebook noise
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
+.DS_Store
